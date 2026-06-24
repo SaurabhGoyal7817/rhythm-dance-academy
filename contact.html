@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Rhythm Dance Academy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <a class="logo" href="index.html">Rhythm <span>Dance</span></a>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="classes.html">Classes</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+      <li><a class="btn" href="contact.html">Book Free Trial</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="container">
+    <h1>Book Your Free Trial</h1>
+    <p>Send us your details and we will contact you soon.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <h2 style="font-family:'Playfair Display',serif; font-size:40px;">Let’s Start Dancing</h2>
+      <p>Join Rhythm Dance Academy and discover your confidence through dance.</p>
+
+      <p><strong class="highlight">📍 Address:</strong><br>Sector 56, Gurgaon, Haryana</p>
+      <p><strong class="highlight">📞 Phone:</strong><br>+91 98765 43210</p>
+      <p><strong class="highlight">✉ Email:</strong><br>rhythmdanceacademy@gmail.com</p>
+      <p><strong class="highlight">🕒 Timings:</strong><br>Monday – Sunday: 10:00 AM to 8:00 PM</p>
+
+      <a class="btn" href="https://wa.me/919876543210" target="_blank">Chat on WhatsApp</a>
+    </div>
+
+    <div class="form-box">
+      <h3 style="margin-bottom:20px; color:#ff3cac;">Enquiry Form</h3>
+
+      <form onsubmit="sendWhatsApp(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <select id="course" required>
+          <option value="">Select Dance Class</option>
+          <option>Bollywood Dance</option>
+          <option>Hip Hop</option>
+          <option>Classical Dance</option>
+          <option>Zumba Fitness</option>
+          <option>Kids Dance Classes</option>
+          <option>Wedding Choreography</option>
+        </select>
+
+        <textarea id="message" placeholder="Write your message"></textarea>
+
+        <button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="container">
+    <iframe
+      src="https://www.google.com/maps?q=Sector%2056%20Gurgaon&output=embed"
+      width="100%"
+      height="350"
+      style="border:0; border-radius:16px;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Rhythm Dance Academy | Demo Website Created for Portfolio Purpose</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/919876543210" target="_blank">☎</a>
+<script src="script.js"></script>
+</body>
+</html>
